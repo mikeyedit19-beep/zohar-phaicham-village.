@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zohar Phaicham | Official Village Portal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --deep-green: #1b3022;
+            --royal-gold: #c5a059;
+            --off-white: #fdfcfb;
+            --text-dark: #1a1a1a;
+            --clay: #a67c52;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--off-white);
+            color: var(--text-dark);
+        }
+
+        nav {
+            background-color: var(--deep-green);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-area { display: flex; align-items: center; color: white; gap: 12px; }
+        /* ADDED LOGO STYLE */
+        .nav-logo-img { width: 45px; height: 45px; border-radius: 50%; border: 2px solid var(--royal-gold); background: #fff; }
+        .logo-text h2 { font-family: 'Merriweather', serif; font-size: 1.1rem; margin: 0; }
+        .logo-text p { font-size: 0.65rem; opacity: 0.8; margin: 0; text-transform: uppercase; letter-spacing: 1px; }
+
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; }
+        .btn-cta { background: var(--royal-gold); padding: 8px 18px; border-radius: 5px; color: white !important; }
+
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('http://googleusercontent.com/image_collection/image_retrieval/3993276962411560750_0');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10%;
+            color: white;
+            border-bottom: 30px solid var(--royal-gold);
+        }
+
+        header h1 { font-family: 'Merriweather', serif; font-size: 3.5rem; }
+        header .subtitle { font-size: 2rem; font-weight: 300; border-left: 4px solid var(--royal-gold); padding-left: 15px; margin: 10px 0; }
+
+        .container { max-width: 1200px; margin: 60px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; }
+
+        h2 { font-family: 'Merriweather', serif; font-size: 2.2rem; margin-bottom: 10px; color: var(--deep-green); }
+        .underline { width: 60px; height: 4px; background: var(--royal-gold); margin-bottom: 30px; }
+
+        .timeline { position: relative; padding-left: 30px; }
+        .timeline::before { content: ''; position: absolute; left: 0; top: 0; height: 100%; width: 2px; background: var(--royal-gold); }
+        
+        .timeline-item { position: relative; margin-bottom: 40px; }
+        .timeline-item::after { content: ''; position: absolute; left: -39px; top: 5px; width: 16px; height: 16px; background: var(--clay); border-radius: 50%; }
+        
+        .timeline-item h4 { color: var(--clay); font-weight: 700; margin-bottom: 5px; }
+        .timeline-item p { font-size: 0.95rem; line-height: 1.6; opacity: 0.9; }
+
+        .gallery-wrap h2 { margin-bottom: 20px; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+        .gallery-grid img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: 0.3s; }
+        .gallery-grid img:hover { transform: scale(1.05); }
+        .gallery-grid img:nth-child(5) { border: 4px solid var(--royal-gold); }
+
+        .community-links { margin-top: 40px; display: flex; gap: 20px; }
+        .link-card { flex: 1; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center; }
+        .link-card i { font-size: 2rem; color: var(--royal-gold); margin-bottom: 10px; }
+        .link-card a { display: block; margin-top: 10px; color: var(--deep-green); font-weight: bold; text-decoration: none; border: 1px solid var(--royal-gold); padding: 5px; border-radius: 4px; }
+
+        /* WELFARE STYLE */
+        .welfare-box { background: #fff; padding: 40px; border-radius: 15px; text-align: center; margin-top: 40px; border: 1px solid #eee; }
+
+        footer { background: var(--deep-green); color: white; padding: 40px 10%; margin-top: 80px; text-align: center; }
+
+        @media (max-width: 900px) {
+            .container { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.5rem; }
+            .community-links { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-area">
+            <div class="logo-text">
+                <h1>ZOHAR PHAICHAM</h1>
+                <p>Official Village Portal</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#history">History</a>
+            
+            <a href="#contact-admin" class="btn-cta">Contact Us</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>ZOHAR PHAICHAM | VILLAGE</h1>
+        <div class="subtitle">Official Village Portal</div>
+        <p>Unified in Faith and Heritage since 1990</p>
+    </header>
+
+    <div class="container" id="history">
+        <div class="history-side">
+            <h2>Village History</h2>
+            <div class="underline"></div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>Founded: 1990 by Seithang Haokip </h4>
+                    <p>Zohar Phaicham was established as a home for two distinct religious communities living in harmony.
+                    The current Village Chief is Mr.Seithang Haokip,and J.Samuel Haokip as the secretary of the village.
+                Our Village isn't yet recognised by much as it is a small village and is located in the norhtern part of Churachandpur,where the war between Kuki and Meitei broke out.
+            </p>
+                </div>
+                <div class="timeline-item">
+                    <h4>Zohar Beit Shalom (Judaism)</h4>
+                    <p>Our Jewish community members, contributing to the village's unique spiritual identity.
+                    The Jewish community contibutes about 65% of the village population and is the main religion as of the village.It was founded in the year 2003 with the construction of our Synagogue with the help of the people of the village.
+                The leaders consists of The Chairman,The Secretary,The Khazan(Leading via religion),The Shamash(that looks after the Synagogue),The Treasurer and last but not the least Finance namely Mr.Michael Singon(CHairman),Mr.Shimon Singson(Secretary),Mr.Yona Manlun(Khazan),Mr.Khaim Hatlang(Communites shamash),Mr.Mordechai Haokip(treasure) and Mr.Gilad Vaiphei(Fincance) Respectively, The communites comprises of different people speaking in difference language but is not a matter of language barrier and the prayer worship service in the jewish communities consist of sacharit(morning service), Minkha(Evening service), Arvit(Night Service), The communities follows the teaching of Rabbanic laws and From the Torah, The Khazan is considered as the head of the prayer service. Although the communities is small in number we considered ourselves as one small happy family and looked out for each other in our hard times and joyful times too. Jews celebrate 7 relegius festival in a year consisting of Rosh Hashana, Sukkot, Pessach, Yom Kippur, Shavout, Purim and Khanukah and also celebrate shabbat as a weekend holiday which is always on saturday of every week, and rosh kodesh on strating of every month. they Also celebrate many minor and major fasting. They strictly follows rabbanic halacha, The main motive of people living in this communities is to do aliyah and reside in israel so that they can ahieved the commandment of torah and mitzvot. 
+
+            </p>
+                </div>
+                <div class="timeline-item">
+                    <h4>Zohar KBC (Christianity)</h4>
+                    <p>Our Christian community members, integral to our shared cultural and social fabric.Zohar Phaicham KBC was Established in the year 2010 .The christian contributes about 35% of the village's population.The leaders consists of Mr.Hemlet Hakip (Chairman),Mr Paogun Haokip(Secretary),Mr.Paongam Haokip (Treasure).As the community is small in number and there's shortage of people we sometimes called a pastor from different area's to preach usually on sunday or on any worship service...but this does not makes any difference from other communities where they have lots of people...also since it's a small group of communities we shared love,laughter,grief and we lookout for each other and considered ourselves as a family..the communities even consist of youth fellowship and the youth communities is considered to be the backbone of the communities since the hardwork is done by them. like any other communities we celebrate different holiday and festival such as christmas and new year together and conduct a semi sports events in between these two because it is that time of the year where all the communities i,e children parents or old ones come together as family and in complete since we have kids going to school or people working for their livelihood througout the year. lastly we appreciate everyone and MAY GOD BLESS Zohar KBC
+                    </p>
+                </div>
+                <div class="timeline-item                   
+                 <h4>Village Leadership</h4>
+                    <p><strong>Chief:</strong> SEITHANG HAOKIP<br>
+                    <strong>Secretary:</strong> J. Shmuel Haokip</p>
+                </div>
+            </div>
+                <div class="timeline-item>
+                    <h4>Zohar Phaicham Youth Club (ZPYC)</h4>
+                    <p>The Youth Club of our village Holds the main power in the vilage as they are the one who usually does all the main works e.g. looking after the village,making rules and regulation and taking actions. as the motto of the village that says "BE THE FIRST" the youth of the village always try their best to be the first to arrive in any difficulty relating to the village problems. The youth of this village is governed by The President,Vice President,Secretary,And Treasure who holds the power to order any of the youth members since the village population is small in number the elder of the village have decided to include people from 13 years of age to be in the youth member. Unlike any other village most of the work is done usually by kids of age 13-18 years of range
+            </p>
+           
+        </div>
+
+        
+        </div>
+    </div>
+
+    <section id="contact-admin" style="max-width: 1200px; margin: 60px auto; padding: 0 20px;">
+        <h2>Connect & Governance</h2>
+        <div class="underline"></div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #1b3022;">
+                <h4 style="margin-bottom: 20px; color: #1b3022;"><i class="fas fa-phone-alt"></i> Official Contacts</h4>
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <a href="https://wa.me/919863252251" target="_blank" style="text-decoration: none; background: #25D366; color: white; padding: 12px; border-radius: 8px; text-align: center; font-weight: bold;">
+                        <i class="fab fa-whatsapp"></i> Chat: 9863252251
+                    </a>
+                    <a href="https://wa.me/919863251293" target="_blank" style="text-decoration: none; background: #25D366; color: white; padding: 12px; border-radius: 8px; text-align: center; font-weight: bold;">
+                        <i class="fab fa-whatsapp"></i> Chat: 9863251293
+                    </a>
+                </div>
+            </div>
+
+            <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #c5a059; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <h4 style="margin-bottom: 10px; color: #1b3022;">Village Administration</h4>
+                <p style="font-size: 0.85rem; text-align: center; margin-bottom: 20px; opacity: 0.7;">Click below to view the formal leadership structure of Zohar Phaicham.</p>
+                <button onclick="toggleVillageChart()" style="cursor: pointer; background: #c5a059; color: white; border: none; padding: 15px 30px; border-radius: 30px; font-weight: bold; width: 100%; transition: 0.3s;">
+                    <i class="fas fa-sitemap"></i> VIEW VILLAGE CHART
+                </button>
+            </div>
+        </div>
